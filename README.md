@@ -18,10 +18,10 @@ I'm passionate about analyzing data, discovering meaningful insights, and solvin
 | **Programming** | Python |
 | **Data Analysis** | Pandas, NumPy |
 | **Data Visualization** | Power BI, Matplotlib, Excel Charts |
-| **Database** | PostgreSQL, SQL |
+| **Database** | SSMS, SQL |
 | **Excel** | PivotTables, VLOOKUP, XLOOKUP |
 | **Power BI** | Power Query, DAX, Data Modeling, Dashboards |
-| **SQL** | Joins, Subqueries, GROUP BY, SELECT, WHERE |
+| **SQL** | Joins, Subqueries, GROUP BY, SELECT, WHEREs, WINDOWS, CTE |
 
 ---
 
