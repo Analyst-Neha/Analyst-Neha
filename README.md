@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm a Data Analyst! 👋
 
-<!--
-**Analyst-Neha/Analyst-Neha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Turning Data into Insights | Data Analytics | Business Intelligence
 
-Here are some ideas to get you started:
+I'm passionate about analyzing data, discovering meaningful insights, and solving real-world business problems using data-driven approaches.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔍 Interested in Data Analysis and Business Intelligence.
+- 📊 Creating interactive dashboards and data visualizations.
+- 🐍 Exploring data analysis using Python.
+- 💡 Continuously learning and building real-world projects.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Skills |
+|---|---|
+| **Programming** | Python |
+| **Data Analysis** | Pandas, NumPy |
+| **Data Visualization** | Power BI, Matplotlib, Excel Charts |
+| **Database** | PostgreSQL, SQL |
+| **Excel** | PivotTables, VLOOKUP, XLOOKUP |
+| **Power BI** | Power Query, DAX, Data Modeling, Dashboards |
+| **SQL** | Joins, Subqueries, GROUP BY, SELECT, WHERE |
+
+---
+
+## 💻 Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,postgresql,github,vscode" />
+</p>
+
+---
+
+## 📂 Featured Projects
+
+Here are some of my data analytics projects:
+
+- 📊 **Sales Analysis Dashboard** – Analyzing sales performance, revenue trends, and top-performing products using Power BI.
+- 🐍 **Python Data Analysis** – Exploring and analyzing datasets using Pandas and NumPy.
+- 🗄️ **SQL Data Analysis** – Writing SQL queries to extract meaningful business insights.
+- 📈 **Excel Dashboard** – Creating interactive reports using PivotTables, formulas, and charts.
+
+*Project repositories will be updated as I continue building my portfolio.*
+
+---
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: Add your LinkedIn profile URL
+- 📧 Email: Add your professional email
+- 🐙 GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
+
+---
+
+⭐ *"Turning data into decisions, one insight at a time."*
