@@ -56,9 +56,9 @@ Here are some of my data analytics projects:
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile URL
-- 📧 Email: Add your professional email
-- 🐙 GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
+- 💼 LinkedIn: www.linkedin.com/in/nehaagupta-analyst
+- 📧 Email: n4neha2120@gmail.com
+- 🐙 GitHub: [My GitHub Profile](https://github.com/Analyst-Neha/Analyst-Neha)
 
 ---
 
